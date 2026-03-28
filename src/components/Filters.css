@@ -1,0 +1,73 @@
+.filters {
+  width: 100%;
+  padding: 10px;
+}
+
+.filters-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  font-size: 17px;
+}
+
+.filters-header h3 {
+  margin: 0;
+}
+
+.icon {
+  cursor: pointer;
+}
+
+.icon img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.filter-block {
+  border-bottom: 1px solid #ddd;
+  padding: 11px 0;
+}
+
+.title {
+  font-size: 15px;
+  color: #888;
+  margin-bottom: 6px;
+}
+
+.range-values {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.checkbox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.checkbox input {
+  width: 16px;
+  height: 16px;
+  accent-color: #000;
+}
+
+.save {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  color: #6b7c2a;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.filter-block input[type="range"] {
+  width: 100%;
+  accent-color: #4b551e;
+}

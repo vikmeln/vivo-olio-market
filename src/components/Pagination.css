@@ -1,0 +1,51 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  font-size: 14px;
+  color: #555;
+  padding: 20px 0;
+}
+
+.nav {
+  cursor: pointer;
+}
+
+.nav.disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.pages {
+  display: flex;
+  gap: 26px;
+  align-items: center;
+}
+
+.pages span {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pages span:hover {
+  color: #000;
+}
+
+.pages .active {
+  color: #6b7c2a;
+  font-weight: 600;
+}
+
+.dots {
+  cursor: default;
+}
+
+.per-page {
+  margin-left: auto;
+}
+
+.value {
+  margin-left: 6px;
+  cursor: pointer;
+}

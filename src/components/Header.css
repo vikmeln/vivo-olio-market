@@ -1,0 +1,89 @@
+.header {
+  background: linear-gradient(90deg, #7f912d, #4b551e, #343c0f);
+  padding: 16px 24px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: -12px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: 130px;
+}
+
+.right {
+  display: flex;
+  gap: 26px;
+  align-items: center;
+}
+
+.search-wrapper {
+  position: relative;
+}
+
+.search {
+  margin-top: 2px;
+  margin-bottom: 8px;
+  width: 96%;
+  padding: 10px 16px 10px 45px;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.651);
+  background: rgba(255, 255, 255, 0.119);
+  color: white;
+  font-size: 16px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-60%);
+  opacity: 0.7;
+}
+
+.search::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.lang {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  margin-left: 25px;
+  font-size: 14px;
+}
+
+.right button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.right button img {
+  width: 20px;
+  height: 20px;
+}
